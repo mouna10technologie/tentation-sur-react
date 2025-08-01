@@ -1,0 +1,57 @@
+
+header{
+  position: fixed;
+  z-index: 3px;
+}
+img{
+margin-left: 400px ;
+
+}
+
+
+h1{
+  background-image: url("https://sf2.psychologies.com/wp-content/uploads/psycho/2017/02/Rose-couleur-2.jpg");
+  width: 80%;
+  margin-left:90px;
+  text-align: center;
+  border-radius: 30%;
+  
+}
+
+.LeH2{
+  background-image: url("https://sf2.psychologies.com/wp-content/uploads/psycho/2017/02/Rose-couleur-2.jpg");
+  text-align: center;
+  border-radius: 10%;
+  
+  
+}
+
+.Nav{
+
+ 
+  display: flex;
+  justify-content: space-evenly;
+  top:0;
+  background-color:bisque;
+
+width: 100%;
+}
+ul{
+
+  text-decoration: none;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+li{
+  
+  text-decoration: none;
+  margin: 10px;
+  color: black;
+}
+
+body{
+  background-image: url("https://images.squarespace-cdn.com/content/v1/54a5505fe4b0d132f64e0e9b/1562149320919-KUB1EWUNDYY5HO24MWDJ/ke17ZwdGBToddI8pDm48kPTrHXgsMrSIMwe6YW3w1AZ7gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z4YTzHvnKhyp6Da-NYroOW3ZGjoBKy3azqku80C789l0k5fwC0WRNFJBIXiBeNI5fKTrY37saURwPBw8fO2esROAxn-RKSrlQamlL27g22X2A/Influenz-M017-Rose-rose-16x9.jpg");
+  background-repeat: no-repeat;
+background-size: cover;
+}
